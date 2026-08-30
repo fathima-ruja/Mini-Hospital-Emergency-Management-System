@@ -57,21 +57,21 @@ public class MainGUI extends JFrame {
      * Pre-populates 15 sample records across all pages for a comprehensive visual demonstration.
      */
     private void initSampleData() {
-        Patient p1 = new Patient(101, "Kusal Perera", 28, "+94-77-1234567", "Acute Asthma Attack");
-        Patient p2 = new Patient(102, "Pathum Nissanka", 26, "+94-71-2345678", "Severe Cardiac Pain");
-        Patient p3 = new Patient(103, "Chamari Athapaththu", 34, "+94-75-3456789", "High Fever & Dehydration");
-        Patient p4 = new Patient(104, "Wanindu Hasaranga", 27, "+94-77-4567890", "Ankle Fracture");
-        Patient p5 = new Patient(105, "Dilshan Madushanka", 24, "+94-70-5678901", "Acute Appendicitis");
-        Patient p6 = new Patient(106, "Angelo Mathews", 37, "+94-71-6789012", "Hypertensive Crisis");
-        Patient p7 = new Patient(107, "Dinesh Chandimal", 35, "+94-76-7890123", "Severe Allergic Reaction");
-        Patient p8 = new Patient(108, "Dasun Shanaka", 32, "+94-77-8901234", "Deep Laceration");
-        Patient p9 = new Patient(109, "Maheesh Theekshana", 23, "+94-78-9012345", "Mild Concussion");
-        Patient p10 = new Patient(110, "Nuwan Thushara", 29, "+94-72-0123456", "Chemical Exposure");
-        Patient p11 = new Patient(111, "Charith Asalanka", 27, "+94-77-1122334", "Dislocated Shoulder");
-        Patient p12 = new Patient(112, "Dhananjaya de Silva", 32, "+94-71-2233445", "Cardiac Arrhythmia");
-        Patient p13 = new Patient(113, "Dushmantha Chameera", 33, "+94-75-3344556", "Acute Migraine");
-        Patient p14 = new Patient(114, "Matheesha Pathirana", 21, "+94-77-4455667", "Second Degree Burns");
-        Patient p15 = new Patient(115, "Kamindu Mendis", 25, "+94-70-5566778", "Multiple Fractures");
+        Patient p1 = new Patient(101, "Kusal Perera", 28, "077-1234567", "Acute Asthma Attack");
+        Patient p2 = new Patient(102, "Pathum Nissanka", 26, "071-2345678", "Severe Cardiac Pain");
+        Patient p3 = new Patient(103, "Chamari Athapaththu", 34, "075-3456789", "High Fever & Dehydration");
+        Patient p4 = new Patient(104, "Wanindu Hasaranga", 27, "077-4567890", "Ankle Fracture");
+        Patient p5 = new Patient(105, "Dilshan Madushanka", 24, "070-5678901", "Acute Appendicitis");
+        Patient p6 = new Patient(106, "Angelo Mathews", 37, "071-6789012", "Hypertensive Crisis");
+        Patient p7 = new Patient(107, "Dinesh Chandimal", 35, "076-7890123", "Severe Allergic Reaction");
+        Patient p8 = new Patient(108, "Dasun Shanaka", 32, "077-8901234", "Deep Laceration");
+        Patient p9 = new Patient(109, "Maheesh Theekshana", 23, "078-9012345", "Mild Concussion");
+        Patient p10 = new Patient(110, "Nuwan Thushara", 29, "072-0123456", "Chemical Exposure");
+        Patient p11 = new Patient(111, "Charith Asalanka", 27, "077-1122334", "Dislocated Shoulder");
+        Patient p12 = new Patient(112, "Dhananjaya de Silva", 32, "071-2233445", "Cardiac Arrhythmia");
+        Patient p13 = new Patient(113, "Dushmantha Chameera", 33, "075-3344556", "Acute Migraine");
+        Patient p14 = new Patient(114, "Matheesha Pathirana", 21, "077-4455667", "Second Degree Burns");
+        Patient p15 = new Patient(115, "Kamindu Mendis", 25, "070-5566778", "Multiple Fractures");
 
         // Add 15 patients to BST
         patientService.addPatient(p1);
