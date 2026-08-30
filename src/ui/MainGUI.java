@@ -57,21 +57,21 @@ public class MainGUI extends JFrame {
      * Pre-populates 15 sample records across all pages for a comprehensive visual demonstration.
      */
     private void initSampleData() {
-        Patient p1 = new Patient(101, "Eleanor Vance", 28, "+1-555-0192", "Acute Asthma Attack");
-        Patient p2 = new Patient(102, "Marcus Aurelius", 52, "+1-555-0144", "Severe Cardiac Pain");
-        Patient p3 = new Patient(103, "Sophia Loren", 35, "+1-555-0188", "High Fever & Dehydration");
-        Patient p4 = new Patient(104, "David Beckham", 41, "+1-555-0123", "Ankle Fracture");
-        Patient p5 = new Patient(105, "Clara Oswald", 31, "+1-555-0177", "Acute Appendicitis");
-        Patient p6 = new Patient(106, "Arthur Pendragon", 48, "+1-555-0155", "Hypertensive Crisis");
-        Patient p7 = new Patient(107, "Hermione Granger", 24, "+1-555-0166", "Severe Allergic Reaction");
-        Patient p8 = new Patient(108, "Bruce Wayne", 39, "+1-555-0199", "Deep Laceration");
-        Patient p9 = new Patient(109, "Diana Prince", 33, "+1-555-0111", "Mild Concussion");
-        Patient p10 = new Patient(110, "Sherlock Holmes", 45, "+1-555-0133", "Chemical Exposure");
-        Patient p11 = new Patient(111, "Natasha Romanoff", 36, "+1-555-0147", "Dislocated Shoulder");
-        Patient p12 = new Patient(112, "Tony Stark", 50, "+1-555-0158", "Cardiac Arrhythmia");
-        Patient p13 = new Patient(113, "Wanda Maximoff", 29, "+1-555-0169", "Acute Migraine");
-        Patient p14 = new Patient(114, "Peter Parker", 21, "+1-555-0180", "Second Degree Burns");
-        Patient p15 = new Patient(115, "James Bond", 42, "+1-555-0107", "Multiple Fractures");
+        Patient p1 = new Patient(101, "Kusal Perera", 28, "+94-77-1234567", "Acute Asthma Attack");
+        Patient p2 = new Patient(102, "Pathum Nissanka", 26, "+94-71-2345678", "Severe Cardiac Pain");
+        Patient p3 = new Patient(103, "Chamari Athapaththu", 34, "+94-75-3456789", "High Fever & Dehydration");
+        Patient p4 = new Patient(104, "Wanindu Hasaranga", 27, "+94-77-4567890", "Ankle Fracture");
+        Patient p5 = new Patient(105, "Dilshan Madushanka", 24, "+94-70-5678901", "Acute Appendicitis");
+        Patient p6 = new Patient(106, "Angelo Mathews", 37, "+94-71-6789012", "Hypertensive Crisis");
+        Patient p7 = new Patient(107, "Dinesh Chandimal", 35, "+94-76-7890123", "Severe Allergic Reaction");
+        Patient p8 = new Patient(108, "Dasun Shanaka", 32, "+94-77-8901234", "Deep Laceration");
+        Patient p9 = new Patient(109, "Maheesh Theekshana", 23, "+94-78-9012345", "Mild Concussion");
+        Patient p10 = new Patient(110, "Nuwan Thushara", 29, "+94-72-0123456", "Chemical Exposure");
+        Patient p11 = new Patient(111, "Charith Asalanka", 27, "+94-77-1122334", "Dislocated Shoulder");
+        Patient p12 = new Patient(112, "Dhananjaya de Silva", 32, "+94-71-2233445", "Cardiac Arrhythmia");
+        Patient p13 = new Patient(113, "Dushmantha Chameera", 33, "+94-75-3344556", "Acute Migraine");
+        Patient p14 = new Patient(114, "Matheesha Pathirana", 21, "+94-77-4455667", "Second Degree Burns");
+        Patient p15 = new Patient(115, "Kamindu Mendis", 25, "+94-70-5566778", "Multiple Fractures");
 
         // Add 15 patients to BST
         patientService.addPatient(p1);
@@ -90,52 +90,52 @@ public class MainGUI extends JFrame {
         patientService.addPatient(p14);
         patientService.addPatient(p15);
 
-        // Populate sample visit histories across ALL patients (101 - 115)
-        p1.addVisit(new Visit("V101", "2026-01-05", "Dr. Gregory House", "Flu Symptoms", "Paracetamol & Rest"));
-        p1.addVisit(new Visit("V102", "2026-01-18", "Dr. Meredith Grey", "Bronchitis Checkup", "Inhaler Prescribed"));
-        p1.addVisit(new Visit("V103", "2026-08-28", "Dr. Stephen Strange", "Acute Asthma Attack", "Emergency Oxygen"));
+        // Populate sample visit histories across ALL patients (101 - 115) with Sri Lankan Doctors
+        p1.addVisit(new Visit("V101", "2026-01-05", "Dr. Nihal Jayasinghe", "Flu Symptoms", "Paracetamol & Rest"));
+        p1.addVisit(new Visit("V102", "2026-01-18", "Dr. Anula Wijesundere", "Bronchitis Checkup", "Inhaler Prescribed"));
+        p1.addVisit(new Visit("V103", "2026-08-28", "Dr. Sanjeewa Samaranayake", "Acute Asthma Attack", "Emergency Oxygen"));
 
-        p2.addVisit(new Visit("V201", "2026-02-10", "Dr. Stephen Strange", "Angina Pectoris", "ECG & Nitroglycerin"));
-        p2.addVisit(new Visit("V202", "2026-05-14", "Dr. Leonard McCoy", "Hypertension Followup", "Beta Blockers"));
+        p2.addVisit(new Visit("V201", "2026-02-10", "Dr. Ruwan Silva", "Angina Pectoris", "ECG & Nitroglycerin"));
+        p2.addVisit(new Visit("V202", "2026-05-14", "Dr. Channa Fernando", "Hypertension Followup", "Beta Blockers"));
 
-        p3.addVisit(new Visit("V301", "2026-03-01", "Dr. Shaun Murphy", "High Fever", "IV Hydration"));
-        p3.addVisit(new Visit("V302", "2026-06-20", "Dr. Beverly Crusher", "Dehydration", "Electrolyte Solution"));
+        p3.addVisit(new Visit("V301", "2026-03-01", "Dr. Priyantha Karunaratne", "High Fever", "IV Hydration"));
+        p3.addVisit(new Visit("V302", "2026-06-20", "Dr. Duminda Gunawardena", "Dehydration", "Electrolyte Solution"));
 
-        p4.addVisit(new Visit("V401", "2026-04-12", "Dr. John Watson", "Ankle Fracture", "Cast & Crutches"));
-        p4.addVisit(new Visit("V402", "2026-07-05", "Dr. Michaela Quinn", "Fracture Checkup", "X-Ray & Physiotherapy"));
+        p4.addVisit(new Visit("V401", "2026-04-12", "Dr. Harsha Fernando", "Ankle Fracture", "Cast & Crutches"));
+        p4.addVisit(new Visit("V402", "2026-07-05", "Dr. Anula Wijesundere", "Fracture Checkup", "X-Ray & Physiotherapy"));
 
-        p5.addVisit(new Visit("V501", "2026-02-28", "Dr. Gregory House", "Abdominal Pain", "Ultrasound"));
-        p5.addVisit(new Visit("V502", "2026-08-10", "Dr. Meredith Grey", "Acute Appendicitis", "Laparoscopic Appendectomy"));
+        p5.addVisit(new Visit("V501", "2026-02-28", "Dr. Nihal Jayasinghe", "Abdominal Pain", "Ultrasound"));
+        p5.addVisit(new Visit("V502", "2026-08-10", "Dr. Sanjeewa Samaranayake", "Acute Appendicitis", "Laparoscopic Appendectomy"));
 
-        p6.addVisit(new Visit("V601", "2026-03-15", "Dr. Leonard McCoy", "High Blood Pressure", "ACE Inhibitors"));
-        p6.addVisit(new Visit("V602", "2026-07-22", "Dr. Martin Ellingham", "Hypertensive Crisis", "Emergency Antihypertensives"));
+        p6.addVisit(new Visit("V601", "2026-03-15", "Dr. Channa Fernando", "High Blood Pressure", "ACE Inhibitors"));
+        p6.addVisit(new Visit("V602", "2026-07-22", "Dr. Ruwan Silva", "Hypertensive Crisis", "Emergency Antihypertensives"));
 
-        p7.addVisit(new Visit("V701", "2026-04-05", "Dr. Stephen Strange", "Food Allergy", "EpiPen & Antihistamines"));
-        p7.addVisit(new Visit("V702", "2026-08-01", "Dr. Doogie Howser", "Allergic Rash", "Topical Steroids"));
+        p7.addVisit(new Visit("V701", "2026-04-05", "Dr. Priyantha Karunaratne", "Food Allergy", "EpiPen & Antihistamines"));
+        p7.addVisit(new Visit("V702", "2026-08-01", "Dr. Duminda Gunawardena", "Allergic Rash", "Topical Steroids"));
 
-        p8.addVisit(new Visit("V801", "2026-05-10", "Dr. John Watson", "Forearm Laceration", "Sutures & Tetanus Shot"));
-        p8.addVisit(new Visit("V802", "2026-06-15", "Dr. Shaun Murphy", "Suture Removal", "Wound Dressing"));
+        p8.addVisit(new Visit("V801", "2026-05-10", "Dr. Harsha Fernando", "Forearm Laceration", "Sutures & Tetanus Shot"));
+        p8.addVisit(new Visit("V802", "2026-06-15", "Dr. Nihal Jayasinghe", "Suture Removal", "Wound Dressing"));
 
-        p9.addVisit(new Visit("V901", "2026-06-01", "Dr. Michaela Quinn", "Head Impact", "CT Scan"));
-        p9.addVisit(new Visit("V902", "2026-07-18", "Dr. Gregory House", "Mild Concussion", "Bed Rest & Observation"));
+        p9.addVisit(new Visit("V901", "2026-06-01", "Dr. Anula Wijesundere", "Head Impact", "CT Scan"));
+        p9.addVisit(new Visit("V902", "2026-07-18", "Dr. Sanjeewa Samaranayake", "Mild Concussion", "Bed Rest & Observation"));
 
-        p10.addVisit(new Visit("V1001", "2026-01-20", "Dr. Martin Ellingham", "Toxic Inhalation", "Oxygen Therapy"));
-        p10.addVisit(new Visit("V1002", "2026-05-30", "Dr. Beverly Crusher", "Chemical Exposure", "Decontamination & Saline"));
+        p10.addVisit(new Visit("V1001", "2026-01-20", "Dr. Ruwan Silva", "Toxic Inhalation", "Oxygen Therapy"));
+        p10.addVisit(new Visit("V1002", "2026-05-30", "Dr. Channa Fernando", "Chemical Exposure", "Decontamination & Saline"));
 
-        p11.addVisit(new Visit("V1101", "2026-03-10", "Dr. Meredith Grey", "Shoulder Trauma", "Shoulder Sling"));
-        p11.addVisit(new Visit("V1102", "2026-08-12", "Dr. Stephen Strange", "Dislocated Shoulder", "Closed Reduction"));
+        p11.addVisit(new Visit("V1101", "2026-03-10", "Dr. Priyantha Karunaratne", "Shoulder Trauma", "Shoulder Sling"));
+        p11.addVisit(new Visit("V1102", "2026-08-12", "Dr. Duminda Gunawardena", "Dislocated Shoulder", "Closed Reduction"));
 
-        p12.addVisit(new Visit("V1201", "2026-02-05", "Dr. Leonard McCoy", "Palpitations", "Holter Monitor"));
-        p12.addVisit(new Visit("V1202", "2026-07-29", "Dr. Gregory House", "Cardiac Arrhythmia", "Pacemaker Evaluation"));
+        p12.addVisit(new Visit("V1201", "2026-02-05", "Dr. Harsha Fernando", "Palpitations", "Holter Monitor"));
+        p12.addVisit(new Visit("V1202", "2026-07-29", "Dr. Nihal Jayasinghe", "Cardiac Arrhythmia", "Pacemaker Evaluation"));
 
-        p13.addVisit(new Visit("V1301", "2026-04-18", "Dr. Michaela Quinn", "Severe Headache", "Triptan Therapy"));
-        p13.addVisit(new Visit("V1302", "2026-08-05", "Dr. Shaun Murphy", "Acute Migraine", "Dark Room & IV Pain Relief"));
+        p13.addVisit(new Visit("V1301", "2026-04-18", "Dr. Anula Wijesundere", "Severe Headache", "Triptan Therapy"));
+        p13.addVisit(new Visit("V1302", "2026-08-05", "Dr. Sanjeewa Samaranayake", "Acute Migraine", "Dark Room & IV Pain Relief"));
 
-        p14.addVisit(new Visit("V1401", "2026-05-12", "Dr. John Watson", "Thermal Injury", "Burn Ointment"));
-        p14.addVisit(new Visit("V1402", "2026-07-25", "Dr. Doogie Howser", "Second Degree Burns", "Sterile Bandaging"));
+        p14.addVisit(new Visit("V1401", "2026-05-12", "Dr. Ruwan Silva", "Thermal Injury", "Burn Ointment"));
+        p14.addVisit(new Visit("V1402", "2026-07-25", "Dr. Channa Fernando", "Second Degree Burns", "Sterile Bandaging"));
 
-        p15.addVisit(new Visit("V1501", "2026-03-25", "Dr. Meredith Grey", "Rib Trauma", "Analgesics & Rest"));
-        p15.addVisit(new Visit("V1502", "2026-08-20", "Dr. Stephen Strange", "Multiple Fractures", "Orthopedic Casting"));
+        p15.addVisit(new Visit("V1501", "2026-03-25", "Dr. Priyantha Karunaratne", "Rib Trauma", "Analgesics & Rest"));
+        p15.addVisit(new Visit("V1502", "2026-08-20", "Dr. Duminda Gunawardena", "Multiple Fractures", "Orthopedic Casting"));
 
         // Populate 15 queue patients
         queueService.addToWaitingQueue(p2);
