@@ -53,26 +53,93 @@ public class MainGUI extends JFrame {
     /**
      * Pre-populates sample records for an immediate rich visual demonstration.
      */
+    /**
+     * Pre-populates 15 sample records across all pages for a comprehensive visual demonstration.
+     */
     private void initSampleData() {
         Patient p1 = new Patient(101, "Eleanor Vance", 28, "+1-555-0192", "Acute Asthma Attack");
         Patient p2 = new Patient(102, "Marcus Aurelius", 52, "+1-555-0144", "Severe Cardiac Pain");
         Patient p3 = new Patient(103, "Sophia Loren", 35, "+1-555-0188", "High Fever & Dehydration");
         Patient p4 = new Patient(104, "David Beckham", 41, "+1-555-0123", "Ankle Fracture");
+        Patient p5 = new Patient(105, "Clara Oswald", 31, "+1-555-0177", "Acute Appendicitis");
+        Patient p6 = new Patient(106, "Arthur Pendragon", 48, "+1-555-0155", "Hypertensive Crisis");
+        Patient p7 = new Patient(107, "Hermione Granger", 24, "+1-555-0166", "Severe Allergic Reaction");
+        Patient p8 = new Patient(108, "Bruce Wayne", 39, "+1-555-0199", "Deep Laceration");
+        Patient p9 = new Patient(109, "Diana Prince", 33, "+1-555-0111", "Mild Concussion");
+        Patient p10 = new Patient(110, "Sherlock Holmes", 45, "+1-555-0133", "Chemical Exposure");
+        Patient p11 = new Patient(111, "Natasha Romanoff", 36, "+1-555-0147", "Dislocated Shoulder");
+        Patient p12 = new Patient(112, "Tony Stark", 50, "+1-555-0158", "Cardiac Arrhythmia");
+        Patient p13 = new Patient(113, "Wanda Maximoff", 29, "+1-555-0169", "Acute Migraine");
+        Patient p14 = new Patient(114, "Peter Parker", 21, "+1-555-0180", "Second Degree Burns");
+        Patient p15 = new Patient(115, "James Bond", 42, "+1-555-0107", "Multiple Fractures");
 
+        // Add 15 patients to BST
         patientService.addPatient(p1);
         patientService.addPatient(p2);
         patientService.addPatient(p3);
         patientService.addPatient(p4);
+        patientService.addPatient(p5);
+        patientService.addPatient(p6);
+        patientService.addPatient(p7);
+        patientService.addPatient(p8);
+        patientService.addPatient(p9);
+        patientService.addPatient(p10);
+        patientService.addPatient(p11);
+        patientService.addPatient(p12);
+        patientService.addPatient(p13);
+        patientService.addPatient(p14);
+        patientService.addPatient(p15);
 
-        // Add sample visits
-        p1.addVisit(new Visit("V101", "2026-08-10", "Dr. Gregory House", "Asthma Flare-up", "Nebulizer & Steroids"));
-        p1.addVisit(new Visit("V102", "2026-08-25", "Dr. Meredith Grey", "Routine Checkup", "Inhaler Renewal"));
-        p2.addVisit(new Visit("V201", "2026-08-27", "Dr. Stephen Strange", "Angina Pectoris", "ECG & Nitroglycerin"));
+        // Populate 15 visits for Patient 101 (Eleanor Vance)
+        p1.addVisit(new Visit("V101", "2026-01-05", "Dr. Gregory House", "Flu Symptoms", "Paracetamol & Rest"));
+        p1.addVisit(new Visit("V102", "2026-01-18", "Dr. Meredith Grey", "Bronchitis Checkup", "Inhaler Prescribed"));
+        p1.addVisit(new Visit("V103", "2026-02-02", "Dr. Stephen Strange", "Allergic Rash", "Antihistamines"));
+        p1.addVisit(new Visit("V104", "2026-02-14", "Dr. John Watson", "Sprained Wrist", "Bandage & Painkillers"));
+        p1.addVisit(new Visit("V105", "2026-03-01", "Dr. Shaun Murphy", "Ear Infection", "Antibiotic Drops"));
+        p1.addVisit(new Visit("V106", "2026-03-20", "Dr. Leonard McCoy", "High Blood Pressure", "Antihypertensives"));
+        p1.addVisit(new Visit("V107", "2026-04-12", "Dr. Doogie Howser", "Gastritis", "Antacids"));
+        p1.addVisit(new Visit("V108", "2026-05-05", "Dr. Michaela Quinn", "Migraine Attack", "Triptans"));
+        p1.addVisit(new Visit("V109", "2026-05-22", "Dr. Martin Ellingham", "Vitamin Deficiency", "Supplementation"));
+        p1.addVisit(new Visit("V110", "2026-06-10", "Dr. Beverly Crusher", "Sinusitis", "Nasal Spray"));
+        p1.addVisit(new Visit("V111", "2026-07-01", "Dr. Gregory House", "Asthma Followup", "Corticosteroids"));
+        p1.addVisit(new Visit("V112", "2026-07-15", "Dr. Meredith Grey", "Muscle Strain", "Physical Therapy"));
+        p1.addVisit(new Visit("V113", "2026-08-01", "Dr. Stephen Strange", "Eye Irritation", "Lubricating Drops"));
+        p1.addVisit(new Visit("V114", "2026-08-18", "Dr. Shaun Murphy", "Routine Bloodwork", "Normal Panel"));
+        p1.addVisit(new Visit("V115", "2026-08-28", "Dr. Gregory House", "Acute Asthma Attack", "Emergency Oxygen"));
 
-        // Queue sample
+        // Populate 15 queue patients
         queueService.addToWaitingQueue(p2);
+        queueService.addToWaitingQueue(p5);
+        queueService.addToWaitingQueue(p6);
+        queueService.addToWaitingQueue(p8);
+        queueService.addToWaitingQueue(p10);
+        queueService.addToWaitingQueue(p12);
         queueService.addToWaitingQueue(p1);
         queueService.addToWaitingQueue(p3);
+        queueService.addToWaitingQueue(p4);
+        queueService.addToWaitingQueue(p7);
+        queueService.addToWaitingQueue(p9);
+        queueService.addToWaitingQueue(p11);
+        queueService.addToWaitingQueue(p13);
+        queueService.addToWaitingQueue(p14);
+        queueService.addToWaitingQueue(p15);
+
+        // Populate 15 stack completed treatment records
+        stackService.completeTreatment(p1);
+        stackService.completeTreatment(p2);
+        stackService.completeTreatment(p3);
+        stackService.completeTreatment(p4);
+        stackService.completeTreatment(p5);
+        stackService.completeTreatment(p6);
+        stackService.completeTreatment(p7);
+        stackService.completeTreatment(p8);
+        stackService.completeTreatment(p9);
+        stackService.completeTreatment(p10);
+        stackService.completeTreatment(p11);
+        stackService.completeTreatment(p12);
+        stackService.completeTreatment(p13);
+        stackService.completeTreatment(p14);
+        stackService.completeTreatment(p15);
     }
 
     private void initUI() {
