@@ -225,6 +225,8 @@ public class MainGUI extends JFrame {
         refreshPatientTable();
         refreshQueueTable();
         refreshStackTable();
+        txtVisitPatientId.setText("101");
+        actionLoadVisits();
     }
 
     // ==========================================
